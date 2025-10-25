@@ -125,7 +125,7 @@ Features I plan to add:
 ## Screenshots
 
 
-<img src="screenshots/login.png" width="200"> <img src="screenshots/artists.png" width="200"> <img src="screenshots/selectedA.png" width="200"> <img src="screenshots/drawer.png" width="200"> <img src="screenshots/edit.png" width="200">
+<img src="screenshots/login.png" width="200"> <img src="screenshots/artists.png" width="200"> <img src="screenshots/selectedA.png" width="200"> <img src="screenshots/drawer.png" width="200"> 
 
 ## Notes
 
